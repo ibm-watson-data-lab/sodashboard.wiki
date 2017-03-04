@@ -24,6 +24,8 @@
  * ... can tag a question for follow-up and enter a comment
  * ... can assign a question to various internal categories (e.g. performance, API, programming language, ...)
 
+* A SO monitor can register to receive notifications whenever a new SO question was posted. (similar to RSS notifications in Slack)
+
 * A SO data scientist can access a dashboard providing summary information for each monitored tag (e.g. there are 55 open Cloudant questions).
 
 * A SO data scientist can load raw data using an API (e.g. into a jupyter notebook) to run custom analysis
