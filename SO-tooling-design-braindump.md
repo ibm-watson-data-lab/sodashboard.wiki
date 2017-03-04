@@ -4,6 +4,16 @@
 
 ### Hills
 
-1) A SO monitor can quickly identify questions that require attention, such as a response or a follow-up activity. A follow-up activity might result in collateral or another deliverable that would empower other service users to achieve similar goals (as stated in the SO question) without intervention from an IBM employee.
+* A SO monitor can quickly identify questions that require attention, such as a response or a follow-up activity. A follow-up activity might result in collateral or another deliverable that would empower other service users to achieve similar goals (as stated in the SO question) without intervention from an IBM employee.
 
-2) A SO monitor can share/annotate SO metadata to facilitate the monitoring and analysis processes. 
+  * ... can apply filter(s) to show/hide questions associated with certain _tags_ (e.g. `cloudant`)
+  * ... can apply filter(s) to show/hide questions that have _no accepted answer_
+  * ... can apply filter(s) to show/hide questions that have _no answer_ 
+  * ... can manipulate the sort order of questions (default: by date descending => newest questions first)
+  * ... can reset filter conditions and sort order to their defaults (which should reflect the most commonly used presentation format, e.g. "display questions with no accepted answers for all registered tags sorted by date in descending order"
+  * ... doesn't have to re-apply customized display settings each time the SO page is visited
+
+* A SO monitor can share/annotate SO metadata to facilitate the monitoring and analysis processes. 
+ * ... can mark a question answered if an answer was provided but not accepted (and the answer appears to be valid)
+ * ... can tag a question for follow-up and enter a comment
+ * ... can assign a question to various internal categories (e.g. performance, API, programming language, ...)
