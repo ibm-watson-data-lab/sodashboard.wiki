@@ -1,6 +1,6 @@
 ### Stakeholders
- * Stack Overflow monitor, assigned to individuals on a weekly basis. Assures that portfolio related questions get addressed.
- * Stack Overflow activity analyst. Analyzes Stack overflow activity related to our portfolio to identify growth opportunities.
+ * Stack Overflow (SO) monitor, assigned to individuals on a weekly basis. Assures that portfolio related questions get addressed.
+ * Stack Overflow "data scientist". Analyzes Stack overflow activity related to our portfolio to identify growth opportunities.
 
 ### Hills
 
@@ -23,3 +23,7 @@
  * ... can mark a question answered if an answer was provided but not accepted (and the answer appears to be valid)
  * ... can tag a question for follow-up and enter a comment
  * ... can assign a question to various internal categories (e.g. performance, API, programming language, ...)
+
+* A SO data scientist can access a dashboard providing summary information for each monitored tag (e.g. there are 55 open Cloudant questions).
+
+* A SO data scientist can load raw data using an API (e.g. into a jupyter notebook) to run custom analysis
