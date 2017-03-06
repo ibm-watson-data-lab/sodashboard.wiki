@@ -29,3 +29,31 @@
 * A SO data scientist can access a dashboard providing summary information for each monitored tag (e.g. there are 55 open Cloudant questions).
 
 * A SO data scientist can load raw data using an API (e.g. into a jupyter notebook) to run custom analysis
+
+
+-------
+
+Some Notes (This is Glynn here, by the way)
+
+## Authentication
+
+We need to know who's doing what. I suggest we take an nps/advocated approach i.e. a user types "/so" in Slack and gets a link which logs them in to our web-based system (for a long time). 
+
+We also need to know which StackOverflow user this person is. Perhaps on first login, the user is prompted for their StackOverflow "id' and then we pair the Slack user with the StackOverflow user in our user model.
+
+## Workflow - SO Duty
+
+If I'm an SO Monitor, for each new SO question that I am responsible for triaging I should be able to mark it as either:
+
+- for follow up i.e. we should be answering this question
+- not for follow up i.e. this may a perfectly good question but we're not going to answer this one for whatever reason. We can't expect to answer all the questions all of the time
+
+with one click/keypress.
+
+If I'm an SO Monitor, I should be able to see a list of all the "for follow up" questions and be able to assign them to one of our team who would be responsible for answering the question.
+
+## Workflow - SO Answering
+
+If I'm a member of the DevAdv team, I may be assigned an SO question from time to time by the person on SO Duty. I should get a notification (Slack/Email etc) when a question is newly assigned to me. I should be able to view a report that lists all the tickets assigned to me. I should be able to reassign the question to someone else if I can't answer it. I should be able to dismiss the item it is answered by a member of the public
+
+--------------
