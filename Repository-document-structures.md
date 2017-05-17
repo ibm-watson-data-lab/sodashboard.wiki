@@ -2,11 +2,14 @@
 
 ## Document type: question
 
+I
+
 ```
 {
   "_id": " ** CLOUDANT DOCUMENT ID **",
   "_rev": "** CLOUDANT DOCUMENT REVISION **",
-  "owner": null,
+  "type":"question",
+  "owner":"U0Z2VN3EU"
   "status": "new",
   "question": {
     "accepted_answer_id": 42145209,
@@ -35,9 +38,31 @@
   "rejected_by": "W4DL94Y49",
   "rejected_by_name": "ptitzler",
   "rejected_at": "2017-05-02T16:00:29.566Z",
-  "rejected": true
+  "rejected": true,
+  "assigned": true,
+  "assigned_by": "U0Z2VN3EU",
+  "assigned_by_name": "glynn.bird",
+  "assigned_at": "2017-05-17T13:31:35.596Z",
+  "notes": [{
+		"time": "2017-05-17T13:31:48.407Z",
+		"note": "first note",
+		"who": "glynn.bird"
+	}, {
+		"time": "2017-05-17T13:31:51.380Z",
+		"note": "second note",
+		"who": "glynn.bird"
+	}],
+  "time_to_fix": "99",
+  "answered": true,
+  "answered_by": "U0Z2VN3EU",
+  "answered_by_name": "glynn.bird",
+  "answered_at": "2017-05-17T13:32:06.595Z", 
+  "custom_tags": ["a", "b", "c", "monkey"]
 }
 ```
+
+
+
 
 ## User documents
 
