@@ -2,7 +2,7 @@ The dashboard requires some design documents to present to create indexes used t
 
 ## Creating the Design Document
 
-In the Cloudant dashboard, select the "so" database and select "New Document". Cut and paste the JSON below:
+The following design document should be created on application startup. If not, cut and paste the JSON below into the `questions` database:
 
 ```js
 {
