@@ -37,7 +37,7 @@ The app will create the database (and another called "tokens") at startup.
 
 ## Starting the app
 
-You can start the app from the command-line with `npm start`:
+After using git to create a local replica of the SO Dashboard project, you can start the app by running `npm start` from the command line while in the root directory of the project:
 
 ```sh
 > npm start
