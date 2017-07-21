@@ -23,7 +23,7 @@ In order to run, the `sodashboard` project needs to know how to connect to your 
 
 - CLOUDANT_URL - the full URL, including admin credentials for your Cloudant instance
 - CLOUDANT_DB - the name of the database to use, defaults to "questions"
-- SLACK_TOKEN - the token that Slack sends with a login webhook. Set this to "mytoken" if you don't have a slack instance to connect to.
+- SLACK_TOKEN - the token that Slack sends with a login webhook. Set this to "mytoken" if you don't have a slack instance to connect to. Have Slack but don't know what your Slack token is? Type `/sodashboard` into any Slack channel and hit return. From the resulting URL, copy the string of digits that appears after the `?` -- that's your token!
 
 Set the vars like this:
 
