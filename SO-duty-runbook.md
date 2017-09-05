@@ -12,8 +12,8 @@ If you are on Stack Overflow duty:
  > In the Slack channel click on the _view on stackoverflow_ link and in Stack Overflow click _add a comment_.
  > Click on the _view on the dashboard_ link and change the ownership status.
  * If you don't know the answer and can't spend time investigating delegate the question to somebody in the team.
- > Click on the _view on the dashboard_ link and _Users with matching tag_. Contact one or more of the listed users.
+ > Click on the _view on the dashboard_ link and _Users with matching tag_. Contact one or more of the listed users. If somebody agrees assign them as owner.
  * If you don't know the answer and can't spend time investigating delegate the question to an SME outside the team.
- > Click on the _view on the dashboard_ link and add a new note, identifying who was contacted adding any useful information. 
+ > Click on the _view on the dashboard_ link, select _Other_ and enter the SME information. Also add a new note adding any useful information.
  * If the question has been answered correctly (either in a comment or in an answer) and the status is not (yet) reflected in the dashboard change the question status.
  > Click on the _view on the dashboard_ link in Slack and change the status.
