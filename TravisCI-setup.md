@@ -12,7 +12,7 @@ View the Repository settings page (e.g. https://travis-ci.org/ibm-watson-data-la
 
 **BXIAM** This is access token for the `bx` command line tool.  Generate it with this command (check that you have the expected values for `bx target`, this will log you in to the exact same account/region/org/space):
 
-  bx iam api-key-create [give the key a name]
+  `bx iam api-key-create [give the key a name]`
 
 This is used in the `deploy.sh` script to log us in.
 
