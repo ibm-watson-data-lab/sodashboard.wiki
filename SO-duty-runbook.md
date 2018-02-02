@@ -16,4 +16,4 @@ If you are on Stack Overflow duty:
  * If you don't know the answer and can't spend time investigating delegate the question to an SME outside the team.
  > Click on the _view on the dashboard_ link, select _Other_ and enter the SME information. Also add a new note adding any useful information.
  * If the question has been answered correctly (either in a comment or in an answer) and the status is not (yet) reflected in the dashboard change the question status.
- > Click on the _view on the dashboard_ link in Slack and change the status.
+ > Click on the _view on the dashboard_ link in Slack, edit the question and click the "Answered" button.
